@@ -1,1 +1,1 @@
-Welcome to the Automacao_Lokomat wiki!
+Bem vindo a página inicial do projeto de automação do Lokomat!
