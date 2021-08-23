@@ -1,0 +1,4 @@
+O lokomat é um sistema de reabilitação de marcha que serve para auxiliar o tratamento de pessoas com deficiências motoras nos membros inferiores. 
+Com o intuito de tornar este procedimento mais eficiente tanto em questão de tempo quanto de eficácia, este projeto foi desenvolvido em parceria de programadores, profissionais da saúde e pacientes pertencentes ao Instituto Internacional de Neuroengenharia - Edmond e Lily Safra. 
+
+Atualmente, sabe-se que grande parte dos erros que ocorrem durante um tratamento fisioterápico é devido a falha humana. Diversos fatores podem contribuir para o surgimento destes erros, porém, uma forma de prevenir que ocorra é trabalhar na automação desta atividade. Portanto, utilizando linguagem Python para escrever o código que será utilizado pelo aparelho, este projeto irá melhorar todas as etapas deste procedimento.
